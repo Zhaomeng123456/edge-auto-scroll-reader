@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>边缘自动阅读</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>边缘自动阅读</h1>
+
+    <label class="row toggle-row">
+      <span>启用自动滚动</span>
+      <input type="checkbox" id="enabled" />
+    </label>
+
+    <label class="row">
+      <span>感应区高度</span>
+      <span class="value" id="zoneHeightValue">120 px</span>
+    </label>
+    <input type="range" id="zoneHeight" min="60" max="200" step="10" value="120" />
+
+    <label class="row">
+      <span>最大速度</span>
+      <span class="value" id="maxSpeedValue">8 px/帧</span>
+    </label>
+    <input type="range" id="maxSpeed" min="2" max="20" step="1" value="8" />
+
+    <p class="hint">鼠标靠近页面顶部向上滚动，靠近底部向下滚动。</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
