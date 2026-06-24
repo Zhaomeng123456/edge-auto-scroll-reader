@@ -68,7 +68,7 @@
 ## 项目结构
 
 ```
-extend/
+edge-auto-scroll-reader/
 ├── manifest.json          # 扩展清单（Manifest V3）
 ├── content/
 │   └── scroll.js          # 内容脚本：鼠标追踪与滚动逻辑
